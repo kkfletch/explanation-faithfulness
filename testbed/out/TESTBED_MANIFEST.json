@@ -1,0 +1,162 @@
+{
+ "frozen_on": "2026-09-28T20:29:30+00:00",
+ "datasets": {
+  "ml1m": {
+   "model": "base-model reimplementation (numpy): NCF seed 42 + JBF (Eqs. 14-18)",
+   "lambda": 0.5,
+   "seed": 42,
+   "n_pool": 6038,
+   "n_eligible": 5537,
+   "allocation": {
+    "DB+": 54,
+    "DB-": 54,
+    "IB+": 33,
+    "IB-": 53,
+    "PB+": 53,
+    "PB-": 53
+   },
+   "population_by_stratum": {
+    "DB+": 1578,
+    "DB-": 1095,
+    "IB+": 57,
+    "IB-": 292,
+    "PB+": 566,
+    "PB-": 2450
+   },
+   "sha256": {
+    "coalitions.csv.gz": "ea772254eb37e96b2e556730ebecc96f9a5dba722503ab01391a6529eda3bfbb",
+    "model_meta.json": "255dbf0c2847a7c962b4a3e7b21d063cc48004f835df32623dcb39c530e5afd5",
+    "pairs.csv": "b80f8f00f78d61384238619056c9ff624c31780eeab42f80f72996a0d0093dd8",
+    "texts.jsonl": "d3b22937314524ce1b579e97749af720a58e026fb702b0556508a9837805e547"
+   },
+   "model_checkpoints_sha256": {
+    "base_NCF_42.npz": "3ebe10c79ff8aa1fbe9fffccf4ffa6f661938f06463b8f0eb5cc073334daafcd",
+    "jbf_NCF_42_0.5_full.npz": "2a58e57c69ea61f6bb4a497936303fe676d5b60039fcc7bf70e96a2ae7089167"
+   }
+  },
+  "rtr": {
+   "model": "base-model reimplementation (numpy): NCF seed 42 + JBF (Eqs. 14-18)",
+   "lambda": 0.5,
+   "seed": 42,
+   "n_pool": 13465,
+   "n_eligible": 1059,
+   "allocation": {
+    "DB+": 133,
+    "IB+": 35,
+    "PB+": 132
+   },
+   "population_by_stratum": {
+    "DB+": 2318,
+    "DB-": 6201,
+    "IB+": 1685,
+    "PB+": 3114,
+    "PB-": 147
+   },
+   "sha256": {
+    "coalitions.csv.gz": "97587f6733c6df2bb739208ae0fadd8544c18577af6e2663243f04395091d21a",
+    "model_meta.json": "e47ac74a11102d1c62fb2679b24c93659de2bcd3127b1e13a92d59f82fbf20b1",
+    "pairs.csv": "aac16f4dde293f5a7aaaba965cc03a346f6c7eca5b1754e1dfbedbf2c860e97d",
+    "texts.jsonl": "5245a784937d08c58a9fb71e146a7027e3f357530c0aedc45a20603f5f980a31"
+   },
+   "model_checkpoints_sha256": {
+    "base_NCF_42.npz": "60321c97e31c7ddd0a14eec6daa282519ec32c838ff90011aed9e637835280b1",
+    "jbf_NCF_42_0.5_full.npz": "d7f7e766df8541072dc5811cec15f8c6fa3af3c00c20dd05cb3d50bbdffc1925"
+   }
+  },
+  "douban_book": {
+   "model": "base-model reimplementation (numpy): NCF seed 42 + JBF (Eqs. 14-18)",
+   "lambda": 0.5,
+   "seed": 42,
+   "n_pool": 1414,
+   "n_eligible": 1008,
+   "allocation": {
+    "DB+": 4,
+    "DB-": 31,
+    "IB+": 30,
+    "IB-": 229,
+    "PB-": 6
+   },
+   "population_by_stratum": {
+    "DB+": 89,
+    "DB-": 78,
+    "IB+": 109,
+    "IB-": 1116,
+    "PB+": 9,
+    "PB-": 13
+   },
+   "sha256": {
+    "coalitions.csv.gz": "437114683714d216919813a10f62baf206a71fc35a3585d39347ef1162204c9f",
+    "model_meta.json": "277c8bc5b6df76a416e95be32a557285a2692cc8748fcb8fc5bda61f85a7fd3e",
+    "pairs.csv": "00f7b6e91e7686ea5cf38a4e014065093005b11fdcb0d7e021dfa8ebd176b7a5",
+    "texts.jsonl": "e3bbf5c4ea4eedbc04c6eaf2cfeacb7588a5418a6110883fcbbfbc1b85a57509"
+   },
+   "model_checkpoints_sha256": {
+    "base_NCF_42.npz": "0fe13165a52d5596efff582baa1864f37a292c02c34fe3dfbc5f0ca9427187b2",
+    "jbf_NCF_42_0.5_full.npz": "b4bb3805da9c0d5d9d9915830340bcca2c85a965407b227f62beaf0fc91986b6"
+   }
+  },
+  "douban_music": {
+   "model": "base-model reimplementation (numpy): NCF seed 42 + JBF (Eqs. 14-18)",
+   "lambda": 0.5,
+   "seed": 42,
+   "n_pool": 1082,
+   "n_eligible": 633,
+   "allocation": {
+    "IB+": 36,
+    "IB-": 203,
+    "PB+": 10,
+    "PB-": 51
+   },
+   "population_by_stratum": {
+    "DB-": 6,
+    "IB+": 58,
+    "IB-": 902,
+    "PB+": 15,
+    "PB-": 101
+   },
+   "sha256": {
+    "coalitions.csv.gz": "c9ad70601cb19fe7dd869089d5aee84fe78733e1a36d03fb0ca2a30fbff6e26f",
+    "model_meta.json": "82e7de63290bbbdbf4e5e46b1497a749e3e6203de0fff4667cff569db4dc84d5",
+    "pairs.csv": "ebb652ab54d773c5cdf2ae6e1df95a6592dafbb15630e2605816b2c67baed9a7",
+    "texts.jsonl": "c5f467c4786c1791d604ae993d059a8b376cb0ee8010619f8c84141059324e7c"
+   },
+   "model_checkpoints_sha256": {
+    "base_NCF_42.npz": "e722a15dd824fb946422c9231dfae056e111bdac6be3ea5e341bcdbcf5cf77b1",
+    "jbf_NCF_42_0.5_full.npz": "d3d2c63152ebbc33533e3ae51b523aa786a0a389bd4f03be9a90050dbef8abd0"
+   }
+  },
+  "douban_movie": {
+   "model": "base-model reimplementation (numpy): NCF seed 42 + JBF (Eqs. 14-18)",
+   "lambda": 0.5,
+   "seed": 42,
+   "n_pool": 2507,
+   "n_eligible": 2246,
+   "allocation": {
+    "DB+": 50,
+    "DB-": 50,
+    "IB+": 50,
+    "IB-": 50,
+    "PB+": 50,
+    "PB-": 50
+   },
+   "population_by_stratum": {
+    "DB+": 119,
+    "DB-": 120,
+    "IB+": 282,
+    "IB-": 1579,
+    "PB+": 118,
+    "PB-": 289
+   },
+   "sha256": {
+    "coalitions.csv.gz": "509e151c9fc5ffb9a5b726d41cf9eaff594b307e754f37f709c57bf5052f20fe",
+    "model_meta.json": "99473ab172b1583a940a39bcd32dc9d6a22080ffd53fcb3994e38f7dbdbda239",
+    "pairs.csv": "4ebbbf52d4e0a0dc02dbd123b8687bfd7089aa87f7d71b6a2f779b9f723cca8f",
+    "texts.jsonl": "16d0f1b853f3dedf718359eec61162b0af5403f9ffb5eefd2492422592450433"
+   },
+   "model_checkpoints_sha256": {
+    "base_NCF_42.npz": "7ab75aad247a964211da3b22038d3c10829ca905027552fe040f1cd5da285db5",
+    "jbf_NCF_42_0.5_full.npz": "24bb0d73f39377f25ede1c8f56d96eb6290bf90aa64433ccf34d3e3874b58cda"
+   }
+  }
+ }
+}

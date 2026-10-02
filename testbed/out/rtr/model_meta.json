@@ -1,0 +1,30 @@
+{
+  "model": "base-model reimplementation (numpy): NCF seed 42 + JBF (Eqs. 14-18)",
+  "dataset": "rtr",
+  "lambda": 0.5,
+  "seed": 42,
+  "x0": {
+    "PB": -0.41220895636836113,
+    "IB": 0.30564607848066544,
+    "DB_age": -0.7333122856808567
+  },
+  "n_pairs": 13465,
+  "groups": {
+    "PB": [
+      0
+    ],
+    "IB": [
+      1
+    ],
+    "DB": [
+      2
+    ]
+  },
+  "item_noun": "garment",
+  "genre_word": "category",
+  "checkpoints_sha256": {
+    "base_NCF_42.npz": "60321c97e31c7ddd0a14eec6daa282519ec32c838ff90011aed9e637835280b1",
+    "jbf_NCF_42_0.5_full.npz": "d7f7e766df8541072dc5811cec15f8c6fa3af3c00c20dd05cb3d50bbdffc1925"
+  },
+  "prepared_sha256": "b81cb029347e523ceffdd919b936fe58299b4f09a93d2fdd19f78cebffa3e2ee"
+}

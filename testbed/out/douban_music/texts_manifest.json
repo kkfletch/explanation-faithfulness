@@ -1,0 +1,25 @@
+{
+  "generator": "template",
+  "n_texts": 7200,
+  "conditions": [
+    "C0",
+    "C0p",
+    "C1",
+    "C2",
+    "C3",
+    "C4",
+    "C5",
+    "C6"
+  ],
+  "depths": [
+    "brief",
+    "medium",
+    "detailed"
+  ],
+  "failed_edits": 0,
+  "extractor_check_rate": 1.0,
+  "sha256": {
+    "texts.jsonl": "c5f467c4786c1791d604ae993d059a8b376cb0ee8010619f8c84141059324e7c",
+    "pairs.csv": "ebb652ab54d773c5cdf2ae6e1df95a6592dafbb15630e2605816b2c67baed9a7"
+  }
+}

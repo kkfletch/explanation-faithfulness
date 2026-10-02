@@ -1,0 +1,30 @@
+{
+  "model": "base-model reimplementation (numpy): NCF seed 42 + JBF (Eqs. 14-18)",
+  "dataset": "douban_book",
+  "lambda": 0.5,
+  "seed": 42,
+  "x0": {
+    "PB": -0.4767220826854334,
+    "IB": 0.6978622867277953,
+    "DB_location": -0.4907452374995226
+  },
+  "n_pairs": 1414,
+  "groups": {
+    "PB": [
+      0
+    ],
+    "IB": [
+      1
+    ],
+    "DB": [
+      2
+    ]
+  },
+  "item_noun": "book",
+  "genre_word": "tags",
+  "checkpoints_sha256": {
+    "base_NCF_42.npz": "0fe13165a52d5596efff582baa1864f37a292c02c34fe3dfbc5f0ca9427187b2",
+    "jbf_NCF_42_0.5_full.npz": "b4bb3805da9c0d5d9d9915830340bcca2c85a965407b227f62beaf0fc91986b6"
+  },
+  "prepared_sha256": "8f342d9b63d132d1b263d4d74e99464dce93cb3f388c5c7eb80e5b951f4fa0fc"
+}

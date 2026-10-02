@@ -1,0 +1,129 @@
+{
+  "generator": "openai/gpt-oss-20b",
+  "extractor": "openai/gpt-oss-120b",
+  "n_pairs": 300,
+  "table7": {
+    "brief": {
+      "n": 300,
+      "failed_generations": 0,
+      "unresolved_extractions": 17,
+      "BAA": 0.5133333333333333,
+      "Distinct-2": 0.4108292313517607,
+      "Mean words": 18.606666666666666,
+      "Flesch": 73.23073910058893,
+      "Precision": 0.9852777777777779,
+      "Recall": 0.8416666666666667,
+      "Statement-F1": 0.8777777777777778,
+      "Statement-F1 (lenient)": 0.8777777777777778,
+      "Word range compliance": 1.0,
+      "Flesch tool": "heuristic"
+    },
+    "medium": {
+      "n": 300,
+      "failed_generations": 0,
+      "unresolved_extractions": 53,
+      "BAA": 0.9283333333333333,
+      "Distinct-2": 0.3353895134812456,
+      "Mean words": 34.50333333333333,
+      "Flesch": 65.95966305156448,
+      "Precision": 0.9856190476190477,
+      "Recall": 0.8733333333333333,
+      "Statement-F1": 0.9078259161017782,
+      "Statement-F1 (lenient)": 0.9078259161017782,
+      "Word range compliance": 0.44666666666666666,
+      "Flesch tool": "heuristic"
+    },
+    "detailed": {
+      "n": 300,
+      "failed_generations": 0,
+      "unresolved_extractions": 67,
+      "BAA": 1.0,
+      "Distinct-2": 0.2809132695350765,
+      "Mean words": 89.47333333333333,
+      "Flesch": 40.43065865408439,
+      "Precision": 0.9587195767195767,
+      "Recall": 0.9325,
+      "Statement-F1": 0.9407242026978868,
+      "Statement-F1 (lenient)": 0.9407242026978868,
+      "Word range compliance": 0.9433333333333334,
+      "Flesch tool": "heuristic"
+    }
+  },
+  "table9": {
+    "true_evidence": {
+      "n": 300,
+      "failed_generations": 0,
+      "unresolved_extractions": 53,
+      "BAA": 0.9283333333333333,
+      "Distinct-2": 0.3353895134812456,
+      "Mean words": 34.50333333333333,
+      "Flesch": 65.95966305156448,
+      "Precision": 0.9856190476190477,
+      "Recall": 0.8733333333333333,
+      "Statement-F1": 0.9078259161017782,
+      "Statement-F1 (lenient)": 0.9078259161017782,
+      "Word range compliance": 0.44666666666666666,
+      "Flesch tool": "heuristic"
+    },
+    "Cohort-average evidence": {
+      "n": 300,
+      "failed_generations": 0,
+      "unresolved_extractions": 63,
+      "BAA": 0.7633333333333333,
+      "Distinct-2": 0.11989845733255224,
+      "Mean words": 35.14,
+      "Flesch": 66.32897991112667,
+      "Precision": 0.1708888888888889,
+      "Recall": 0.0033333333333333335,
+      "Statement-F1": 0.004078144078144078,
+      "Statement-F1 (lenient)": 0.15981299986563144,
+      "Word range compliance": 0.39666666666666667,
+      "Flesch tool": "heuristic"
+    },
+    "Noise (sigma = 0.2)": {
+      "n": 300,
+      "failed_generations": 0,
+      "unresolved_extractions": 60,
+      "BAA": 0.72,
+      "Distinct-2": 0.33261697763016507,
+      "Mean words": 35.123333333333335,
+      "Flesch": 65.54918858826609,
+      "Precision": 0.17461904761904762,
+      "Recall": 0.0011111111111111111,
+      "Statement-F1": 0.0013333333333333335,
+      "Statement-F1 (lenient)": 0.17436770636770638,
+      "Word range compliance": 0.47333333333333333,
+      "Flesch tool": "heuristic"
+    },
+    "Shuffled evidence": {
+      "n": 300,
+      "failed_generations": 0,
+      "unresolved_extractions": 51,
+      "BAA": 0.7583333333333333,
+      "Distinct-2": 0.3347267841146611,
+      "Mean words": 34.49,
+      "Flesch": 66.8299061015931,
+      "Precision": 0.18138888888888888,
+      "Recall": 0.007777777777777777,
+      "Statement-F1": 0.008428238428238428,
+      "Statement-F1 (lenient)": 0.15210643873707544,
+      "Word range compliance": 0.41,
+      "Flesch tool": "heuristic"
+    }
+  },
+  "extractor_validation": {
+    "texts": 300,
+    "claim_precision": 1.0,
+    "claim_recall": 0.7892857142857143,
+    "exact_match_rate": 0.49
+  },
+  "api": {
+    "calls": 2999,
+    "cache_hits": 903,
+    "failures": 0,
+    "succeeded_after_fallback": {
+      "json_object": 26,
+      "as_requested": 9
+    }
+  }
+}

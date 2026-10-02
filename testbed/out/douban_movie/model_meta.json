@@ -1,0 +1,30 @@
+{
+  "model": "base-model reimplementation (numpy): NCF seed 42 + JBF (Eqs. 14-18)",
+  "dataset": "douban_movie",
+  "lambda": 0.5,
+  "seed": 42,
+  "x0": {
+    "PB": -0.7732962848506765,
+    "IB": 0.5428202703458239,
+    "DB_location": -0.9417868258899521
+  },
+  "n_pairs": 2507,
+  "groups": {
+    "PB": [
+      0
+    ],
+    "IB": [
+      1
+    ],
+    "DB": [
+      2
+    ]
+  },
+  "item_noun": "movie",
+  "genre_word": "tags",
+  "checkpoints_sha256": {
+    "base_NCF_42.npz": "7ab75aad247a964211da3b22038d3c10829ca905027552fe040f1cd5da285db5",
+    "jbf_NCF_42_0.5_full.npz": "24bb0d73f39377f25ede1c8f56d96eb6290bf90aa64433ccf34d3e3874b58cda"
+  },
+  "prepared_sha256": "60df51a1712e487958968c1481756e473c1aa29f3451e78df420b2483381270b"
+}

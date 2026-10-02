@@ -1,0 +1,36 @@
+{
+  "model": "base-model reimplementation (numpy): NCF seed 42 + JBF (Eqs. 14-18)",
+  "dataset": "ml1m",
+  "lambda": 0.5,
+  "seed": 42,
+  "x0": {
+    "PB": -0.4449203734468368,
+    "IB": 0.42851999899373233,
+    "DB_gender": -0.41055936637619594,
+    "DB_age": 0.10892421652938779,
+    "DB_occupation": -0.20019387819249307,
+    "DB_zip": -0.9925305045604312
+  },
+  "n_pairs": 6038,
+  "groups": {
+    "PB": [
+      0
+    ],
+    "IB": [
+      1
+    ],
+    "DB": [
+      2,
+      3,
+      4,
+      5
+    ]
+  },
+  "item_noun": "movie",
+  "genre_word": "genres",
+  "checkpoints_sha256": {
+    "base_NCF_42.npz": "3ebe10c79ff8aa1fbe9fffccf4ffa6f661938f06463b8f0eb5cc073334daafcd",
+    "jbf_NCF_42_0.5_full.npz": "2a58e57c69ea61f6bb4a497936303fe676d5b60039fcc7bf70e96a2ae7089167"
+  },
+  "prepared_sha256": "af00ed8c5f62422e6b54f4e0cfb7e32b7c4d0e0b859e8d7b29a42cc36ec3a340"
+}

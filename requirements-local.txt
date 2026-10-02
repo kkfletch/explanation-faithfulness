@@ -1,0 +1,6 @@
+# Only for BERTScore and NLI (model/fairexp/explain/testbed_local.py); downloads about 2 GB of models.
+torch
+transformers
+bert-score
+sentencepiece
+protobuf

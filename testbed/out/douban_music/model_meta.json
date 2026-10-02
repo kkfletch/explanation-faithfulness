@@ -1,0 +1,30 @@
+{
+  "model": "base-model reimplementation (numpy): NCF seed 42 + JBF (Eqs. 14-18)",
+  "dataset": "douban_music",
+  "lambda": 0.5,
+  "seed": 42,
+  "x0": {
+    "PB": -0.3306722640445232,
+    "IB": 0.791334947403067,
+    "DB_location": -0.46417160924585693
+  },
+  "n_pairs": 1082,
+  "groups": {
+    "PB": [
+      0
+    ],
+    "IB": [
+      1
+    ],
+    "DB": [
+      2
+    ]
+  },
+  "item_noun": "album",
+  "genre_word": "tags",
+  "checkpoints_sha256": {
+    "base_NCF_42.npz": "e722a15dd824fb946422c9231dfae056e111bdac6be3ea5e341bcdbcf5cf77b1",
+    "jbf_NCF_42_0.5_full.npz": "d3d2c63152ebbc33533e3ae51b523aa786a0a389bd4f03be9a90050dbef8abd0"
+  },
+  "prepared_sha256": "78f7cb3d887e0f84518646252031055984d1ab70560326b93302a72808a6c951"
+}

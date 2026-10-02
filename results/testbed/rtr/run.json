@@ -1,0 +1,17 @@
+{
+  "dataset": "rtr",
+  "pairs": 100,
+  "texts": 2400,
+  "extractor_a": "openai/gpt-oss-120b",
+  "extractor_b": "qwen/qwen3.8-27b",
+  "judge": "openai/gpt-oss-120b",
+  "extractor_prompt": "v2",
+  "api": {
+    "calls": 0,
+    "cache_hits": 13800,
+    "failures": 0,
+    "succeeded_after_fallback": {},
+    "request_adaptations": {},
+    "rate_limited_responses": 0
+  }
+}

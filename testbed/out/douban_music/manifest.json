@@ -1,0 +1,68 @@
+{
+  "frozen_on": "2026-09-28T19:47:10+00:00",
+  "seed": 2027,
+  "n": 300,
+  "guards": {
+    "min_each": 0.001,
+    "min_top": 0.01,
+    "min_second": 0.005,
+    "min_gap_top2": 0.002,
+    "min_net": 0.005
+  },
+  "pool_size": 1082,
+  "eligible": 633,
+  "eligible_by_stratum": {
+    "IB+": 36,
+    "IB-": 536,
+    "PB+": 10,
+    "PB-": 51
+  },
+  "allocation": {
+    "IB+": 36,
+    "IB-": 203,
+    "PB+": 10,
+    "PB-": 51
+  },
+  "population_by_stratum": {
+    "DB-": 6,
+    "IB+": 58,
+    "IB-": 902,
+    "PB+": 15,
+    "PB-": 101
+  },
+  "sha256": {
+    "coalitions.csv.gz": "c9ad70601cb19fe7dd869089d5aee84fe78733e1a36d03fb0ca2a30fbff6e26f",
+    "pairs.csv": "ebb652ab54d773c5cdf2ae6e1df95a6592dafbb15630e2605816b2c67baed9a7"
+  },
+  "model_meta": {
+    "model": "base-model reimplementation (numpy): NCF seed 42 + JBF (Eqs. 14-18)",
+    "dataset": "douban_music",
+    "lambda": 0.5,
+    "seed": 42,
+    "x0": {
+      "PB": -0.3306722640445232,
+      "IB": 0.791334947403067,
+      "DB_location": -0.46417160924585693
+    },
+    "n_pairs": 1082,
+    "groups": {
+      "PB": [
+        0
+      ],
+      "IB": [
+        1
+      ],
+      "DB": [
+        2
+      ]
+    },
+    "item_noun": "album",
+    "genre_word": "tags",
+    "checkpoints_sha256": {
+      "base_NCF_42.npz": "e722a15dd824fb946422c9231dfae056e111bdac6be3ea5e341bcdbcf5cf77b1",
+      "jbf_NCF_42_0.5_full.npz": "d3d2c63152ebbc33533e3ae51b523aa786a0a389bd4f03be9a90050dbef8abd0"
+    },
+    "prepared_sha256": "78f7cb3d887e0f84518646252031055984d1ab70560326b93302a72808a6c951"
+  },
+  "note": "Code hashes at freeze time are omitted: the release edits comments and the package name only."
+}

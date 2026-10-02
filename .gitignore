@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.env
+private_terms.txt
+model/raw/
+model/work/
+model/results/

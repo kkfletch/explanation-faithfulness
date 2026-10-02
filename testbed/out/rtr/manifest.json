@@ -1,0 +1,66 @@
+{
+  "frozen_on": "2026-09-28T19:47:00+00:00",
+  "seed": 2027,
+  "n": 300,
+  "guards": {
+    "min_each": 0.001,
+    "min_top": 0.01,
+    "min_second": 0.005,
+    "min_gap_top2": 0.002,
+    "min_net": 0.005
+  },
+  "pool_size": 13465,
+  "eligible": 1059,
+  "eligible_by_stratum": {
+    "DB+": 378,
+    "IB+": 35,
+    "PB+": 646
+  },
+  "allocation": {
+    "DB+": 133,
+    "IB+": 35,
+    "PB+": 132
+  },
+  "population_by_stratum": {
+    "DB+": 2318,
+    "DB-": 6201,
+    "IB+": 1685,
+    "PB+": 3114,
+    "PB-": 147
+  },
+  "sha256": {
+    "coalitions.csv.gz": "97587f6733c6df2bb739208ae0fadd8544c18577af6e2663243f04395091d21a",
+    "pairs.csv": "aac16f4dde293f5a7aaaba965cc03a346f6c7eca5b1754e1dfbedbf2c860e97d"
+  },
+  "model_meta": {
+    "model": "base-model reimplementation (numpy): NCF seed 42 + JBF (Eqs. 14-18)",
+    "dataset": "rtr",
+    "lambda": 0.5,
+    "seed": 42,
+    "x0": {
+      "PB": -0.41220895636836113,
+      "IB": 0.30564607848066544,
+      "DB_age": -0.7333122856808567
+    },
+    "n_pairs": 13465,
+    "groups": {
+      "PB": [
+        0
+      ],
+      "IB": [
+        1
+      ],
+      "DB": [
+        2
+      ]
+    },
+    "item_noun": "garment",
+    "genre_word": "category",
+    "checkpoints_sha256": {
+      "base_NCF_42.npz": "60321c97e31c7ddd0a14eec6daa282519ec32c838ff90011aed9e637835280b1",
+      "jbf_NCF_42_0.5_full.npz": "d7f7e766df8541072dc5811cec15f8c6fa3af3c00c20dd05cb3d50bbdffc1925"
+    },
+    "prepared_sha256": "b81cb029347e523ceffdd919b936fe58299b4f09a93d2fdd19f78cebffa3e2ee"
+  },
+  "note": "Code hashes at freeze time are omitted: the release edits comments and the package name only."
+}

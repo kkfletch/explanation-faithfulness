@@ -1,0 +1,134 @@
+{
+  "generator": "openai/gpt-oss-20b",
+  "extractor": "openai/gpt-oss-120b",
+  "extractor_prompt": "v2",
+  "n_pairs": 300,
+  "table7": {
+    "brief": {
+      "n": 300,
+      "failed_generations": 0,
+      "unresolved_extractions": 0,
+      "BAA": 0.5066666666666667,
+      "Distinct-2": 0.4162754303599374,
+      "Mean words": 18.04,
+      "Flesch": 75.34672676364065,
+      "Precision": 1.0,
+      "Recall": 0.985,
+      "Statement-F1": 0.99,
+      "Statement-F1 (lenient)": 0.99,
+      "Word range compliance": 1.0,
+      "Flesch tool": "heuristic"
+    },
+    "medium": {
+      "n": 300,
+      "failed_generations": 0,
+      "unresolved_extractions": 2,
+      "BAA": 0.9466666666666667,
+      "Distinct-2": 0.326689154656036,
+      "Mean words": 33.61,
+      "Flesch": 68.1993628575237,
+      "Precision": 0.9953333333333334,
+      "Recall": 0.961111111111111,
+      "Statement-F1": 0.9744242424242425,
+      "Statement-F1 (lenient)": 0.9744242424242425,
+      "Word range compliance": 0.3,
+      "Flesch tool": "heuristic"
+    },
+    "detailed": {
+      "n": 300,
+      "failed_generations": 0,
+      "unresolved_extractions": 1,
+      "BAA": 1.0,
+      "Distinct-2": 0.36336224546774376,
+      "Mean words": 90.54333333333334,
+      "Flesch": 57.14569753967178,
+      "Precision": 0.9873809523809526,
+      "Recall": 0.9891666666666666,
+      "Statement-F1": 0.9877948717948717,
+      "Statement-F1 (lenient)": 0.9877948717948717,
+      "Word range compliance": 0.8966666666666666,
+      "Flesch tool": "heuristic"
+    }
+  },
+  "table9": {
+    "true_evidence": {
+      "n": 300,
+      "failed_generations": 0,
+      "unresolved_extractions": 2,
+      "BAA": 0.9466666666666667,
+      "Distinct-2": 0.326689154656036,
+      "Mean words": 33.61,
+      "Flesch": 68.1993628575237,
+      "Precision": 0.9953333333333334,
+      "Recall": 0.961111111111111,
+      "Statement-F1": 0.9744242424242425,
+      "Statement-F1 (lenient)": 0.9744242424242425,
+      "Word range compliance": 0.3,
+      "Flesch tool": "heuristic"
+    },
+    "Cohort-average evidence": {
+      "n": 300,
+      "failed_generations": 0,
+      "unresolved_extractions": 2,
+      "BAA": 0.915,
+      "Distinct-2": 0.1327823100042937,
+      "Mean words": 32.053333333333335,
+      "Flesch": 67.58949646789651,
+      "Precision": 0.2023333333333333,
+      "Recall": 0.0044444444444444444,
+      "Statement-F1": 0.005186147186147186,
+      "Statement-F1 (lenient)": 0.24944682899946058,
+      "Word range compliance": 0.06666666666666667,
+      "Flesch tool": "heuristic"
+    },
+    "Noise (sigma = 0.2)": {
+      "n": 300,
+      "failed_generations": 0,
+      "unresolved_extractions": 3,
+      "BAA": 0.7766666666666666,
+      "Distinct-2": 0.3484337827121332,
+      "Mean words": 34.626666666666665,
+      "Flesch": 68.33772925818458,
+      "Precision": 0.1871269841269841,
+      "Recall": 0.0011111111111111111,
+      "Statement-F1": 0.001212121212121212,
+      "Statement-F1 (lenient)": 0.17142617730853024,
+      "Word range compliance": 0.4266666666666667,
+      "Flesch tool": "heuristic"
+    },
+    "Shuffled evidence": {
+      "n": 300,
+      "failed_generations": 0,
+      "unresolved_extractions": 3,
+      "BAA": 0.855,
+      "Distinct-2": 0.3230594784042882,
+      "Mean words": 33.336666666666666,
+      "Flesch": 67.52085127048498,
+      "Precision": 0.21317460317460313,
+      "Recall": 0.02222222222222222,
+      "Statement-F1": 0.024594516594516593,
+      "Statement-F1 (lenient)": 0.2296785047311363,
+      "Word range compliance": 0.27666666666666667,
+      "Flesch tool": "heuristic"
+    }
+  },
+  "extractor_validation": {
+    "texts": 300,
+    "claim_precision": 0.9949928469241774,
+    "claim_recall": 0.9935714285714285,
+    "exact_match_rate": 0.9733333333333334,
+    "recall_by_type": {
+      "factor": 1.0,
+      "net": 1.0,
+      "reference": 0.93,
+      "score_from": 0.995,
+      "score_to": 0.995
+    }
+  },
+  "api": {
+    "calls": 0,
+    "cache_hits": 3902,
+    "failures": 0,
+    "succeeded_after_fallback": {}
+  }
+}
