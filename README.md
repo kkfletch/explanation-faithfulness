@@ -1,6 +1,9 @@
 # Do Explanation Metrics Detect Unfaithful Recommendation Explanations? A Ground-Truth Study
 
-Code, frozen testbed and all outputs for the ECIR 2027 short paper (anonymous submission).
+Navkar Uttamchand Jain, Esi Adeborna and Kenneth Fletcher. ECIR 2027 (short paper).
+
+Code, frozen testbed and all outputs for the paper. Every number in it can be reproduced from the
+released outputs without an API key or the raw data (see below).
 
 The testbed explains a post-hoc fairness correction whose score change has exact grouped Shapley
 attributions. On five datasets it holds 36,000 template explanations (300 pairs × 3 depths × 8
@@ -16,9 +19,10 @@ open LLM, and measure how well each metric separates faithful from corrupted tex
 | `testbed/testbed/` | Template generator, paraphrase, corruptions C1–C6, sampling and freezing code |
 | `testbed/checkpoints/` | The frozen fairness-correction weights (λ = 0.5, seed 42) per dataset |
 | `model/fairexp/` | The explained model (data split, bias features, NCF, correction) and the export of coalition values |
-| `model/fairexp/explain/` | LLM generation and extraction (`groq_run.py`), all metric families on the testbed (`testbed_run.py`, `testbed_local.py`), the analysis (`testbed_analyze.py`), human-annotation scoring (`annotation_score.py`), the sign-error analysis (`sign_error.py`) |
+| `model/fairexp/explain/` | LLM generation and extraction (`groq_run.py`), all metric families on the testbed (`testbed_run.py`, `testbed_local.py`), the analysis (`testbed_analyze.py`), Statement-F1's precision and recall separately (`precision_recall.py`), human-annotation scoring (`annotation_score.py`), the sign-error analysis (`sign_error.py`) |
 | `results/` | Every output the paper reports (see below) |
 | `paper/make_figure.py` | Fig. 1 from `detection.csv` |
+| `tools/` | `collect_results.py` copied the outputs from the working folder into `results/`; `check_anonymity.py` scanned the repository before the anonymous review release |
 | `data/README.md` | Where to get the raw datasets (not redistributed) |
 
 ## Setup
@@ -36,7 +40,8 @@ Run from `model/`:
 
 | Paper | Command | Output |
 | --- | --- | --- |
-| Fig. 1, detection AUROC with bootstrap intervals; Sec. 4 extractor validation on the testbed | `python -m fairexp.explain.testbed_analyze --results ../results/testbed --testbed ../testbed/out` | `results/testbed/analysis/detection.md`, `extractors.md` |
+| Fig. 1, detection AUROC with bootstrap intervals; Sec. 4, both extractors against the known claims and against each other on the testbed and on the 9,000 LLM texts (97.8% verdict agreement) | `python -m fairexp.explain.testbed_analyze --results ../results/testbed --testbed ../testbed/out` | `results/testbed/analysis/detection.md`, `extractors.md`, `llm_texts_extractor_agreement.csv` |
+| Sec. 5 RQ2, precision alone misses omission (C5) and recall alone misses the fabricated factor (C4) | `python -m fairexp.explain.precision_recall --results ../results/testbed --testbed ../testbed/out` | `results/testbed/analysis/precision_recall.md` (also checks that the recomputed Statement-F1 equals the stored one) |
 | Fig. 1, the figure | `python ../paper/make_figure.py ../results/testbed/analysis/detection.csv` | `fig_detection.pdf` |
 | Sec. 4, human annotation and both extractors against it | `python -m fairexp.explain.annotation_score --key ../results/annotation/inputs/annotation_key.csv --sheets ../results/annotation/inputs/annotation_sheet_annotator_1.xlsx ../results/annotation/inputs/annotation_sheet_annotator_2.xlsx --results ../results --testbed ../testbed/out --out ../results/annotation --adjudication ../results/annotation/inputs/adjudication_filled.csv` | `results/annotation/annotation_report.md` |
 | Table 1, LLM explanations by depth and under the corrupted-evidence controls; readability | already computed | `results/<dataset>/groq/summary_v2.md` |
@@ -79,6 +84,7 @@ Repeat for `rtr`, `douban_book`, `douban_music` and `douban_movie`, then run `te
 ```
 cd model && python -m tests.test_testbed_offline     # testbed_run + testbed_analyze against a mock API
 cd model && python -m tests.test_groq_offline
+cd model && python -m tests.test_local_nli_offline   # needs requirements-local.txt
 cd testbed && python -m tests.test_pipeline out/ml1m  # faithful texts verify, every corruption changes only its target
 ```
 
@@ -86,4 +92,25 @@ cd testbed && python -m tests.test_pipeline out/ml1m  # faithful texts verify, e
 
 - **Condition labels.** In LLM outputs, `true_evidence` is generation from the true attribution; `Cohort-average evidence`, `Noise (sigma = 0.2)` and `Shuffled evidence` are the three corrupted-evidence controls (medium depth).
 - **Rank ties.** 144 testbed texts whose required factors tie at three decimals are excluded from the analysis (`--keep-rank-ties` keeps them).
+- **Correction.** The explained model is $\hat r^{fair} = \hat r - \lambda c(\mathbf{x})$ with $\lambda = 0.5$; `c` is a small network on the
+  popularity (PB), interaction-history (IB) and demographic-balance (DB) features, trained with the
+  recommender frozen (`model/fairexp/jbf.py`). Absent feature groups are set to their training mean
+  when the coalition values are computed.
 - **Data.** The raw data are not redistributed. The released texts contain item titles from the public datasets.
+
+## Citation
+
+```bibtex
+@inproceedings{jain2027explanation,
+  title     = {Do Explanation Metrics Detect Unfaithful Recommendation Explanations? A Ground-Truth Study},
+  author    = {Jain, Navkar Uttamchand and Adeborna, Esi and Fletcher, Kenneth},
+  booktitle = {Advances in Information Retrieval: 49th European Conference on Information Retrieval (ECIR 2027)},
+  series    = {Lecture Notes in Computer Science},
+  publisher = {Springer},
+  year      = {2027}
+}
+```
+
+## License
+
+MIT (see `LICENSE`). The datasets keep their own licenses (`data/README.md`).

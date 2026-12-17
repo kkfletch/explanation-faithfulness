@@ -1,0 +1,25 @@
+measure,corruption,auroc
+precision_a,C1 sign flip,0.9996598862462915
+precision_a,C2 magnitude,0.9996626180836707
+precision_a,C3 factor swap,1.0
+precision_a,C4 fabricated factor,0.9993252361673415
+precision_a,C5 omission,0.5006781786293826
+precision_a,C6 net change,1.0
+recall_a,C1 sign flip,1.0
+recall_a,C2 magnitude,1.0
+recall_a,C3 factor swap,1.0
+recall_a,C4 fabricated factor,0.5
+recall_a,C5 omission,1.0
+recall_a,C6 net change,1.0
+precision_b,C1 sign flip,0.9975390698275847
+precision_b,C2 magnitude,0.9975547778925149
+precision_b,C3 factor swap,1.0
+precision_b,C4 fabricated factor,0.9951357358932471
+precision_b,C5 omission,0.5004630464357718
+precision_b,C6 net change,1.0
+recall_b,C1 sign flip,1.0
+recall_b,C2 magnitude,1.0
+recall_b,C3 factor swap,1.0
+recall_b,C4 fabricated factor,0.5
+recall_b,C5 omission,1.0
+recall_b,C6 net change,1.0
